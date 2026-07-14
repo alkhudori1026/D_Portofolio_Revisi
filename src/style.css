@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+--background-image-custom-gradient-1:linear-gradient(to right, #6366f1, #2dd4bf);
+--color-custom-1: #75c8ff ;
+--color-custom-2: #2dd4bf ;
+--color-custom-3: #6366f1 ;
+}
+
+html {
+    @apply scroll-smooth
+}
+
+span {
+    @apply text-[#fc5e09]
+}
+
+h1 {
+    @apply text-lg font-bold
+}
+
+h5 {
+    @apply text-xs text-gray-900/80
+}
+
+p {
+    @apply text-[14px]
+}
+
+nav {
+    @apply flex items-center
+}
+
+nav a {
+    @apply p-1.25 bg-custom-3 rounded-lg text-[8px]! flex items-center shadow-md
+}
+
+.layout-section {
+    @apply p-[30px_10%]
+}
+
+.section-1 {
+    @apply min-h-full bg-custom-1
+}
+
+.section-2 {
+    @apply min-h-full bg-custom-2
+}
+
+img {
+    @apply rounded-full
+}
+
+div a {
+    @apply rounded-sm p-[4px_6px] text-[10px] font-semibold flex items-center
+}
+
