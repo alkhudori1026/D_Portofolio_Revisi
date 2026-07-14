@@ -2,6 +2,8 @@
 
 @theme {
 --background-image-custom-gradient-1:linear-gradient(to right, #6366f1, #2dd4bf);
+--background-image-custom-gradient-2:linear-gradient(to bottom, #6366f1, #2dd4bf);
+--background-image-custom-gradient-3:linear-gradient(to top, #6366f1, #2dd4bf);
 --color-custom-1: #75c8ff ;
 --color-custom-2: #2dd4bf ;
 --color-custom-3: #6366f1 ;
@@ -16,35 +18,39 @@ span {
 }
 
 h1 {
-    @apply text-lg font-bold
+    @apply text-lg font-bold md:text-center md:text-[26px]
+}
+
+h3 {
+    @apply text-xs font-semibold border-b border-white/30 min-h-7 text-center 
+    md:text-[17px] md:min-h-9
 }
 
 h5 {
-    @apply text-xs text-gray-900/80
+    @apply text-xs text-gray-900/70 md:text-center
 }
 
 p {
-    @apply text-[14px]
-}
-
-nav {
-    @apply flex items-center
+    @apply text-[12px] md:text-center md:text-[15px]
 }
 
 nav a {
-    @apply p-1.25 bg-custom-3 rounded-lg text-[8px]! flex items-center shadow-md
+    @apply p-1.25 bg-custom-3 rounded-lg font-bold text-[8px]! flex items-center shadow-md
+            hover:bg-custom-2 hover:shadow-lg
+            transition-all duration-300 ease-in-out
+            md:text-[12px]! md:px-[15px]
 }
 
 .layout-section {
-    @apply p-[30px_10%]
+    @apply p-[35px_10%_50px] md:px-[15%]
 }
 
 .section-1 {
-    @apply min-h-full bg-custom-1
+    @apply min-h-full bg-custom-gradient-2
 }
 
 .section-2 {
-    @apply min-h-full bg-custom-2
+    @apply min-h-full bg-custom-gradient-3
 }
 
 img {
@@ -52,6 +58,48 @@ img {
 }
 
 div a {
-    @apply rounded-sm p-[4px_6px] text-[10px] font-semibold flex items-center
+    @apply rounded-sm p-[4px_6px] text-[10px] font-semibold text-center
+            hover:font-bold
+            transition-all duration-300 ease-in-out
+            md:text-[11px] md:px-3
 }
 
+.card-about {
+    @apply bg-white/30 rounded-lg p-[10px_5px]  min-w-32.5 border-l-2 border-gray-400/70 flex flex-col items-start 
+            md:p-[5%_10%] md:border-l-0 md:border-b-2 
+
+            hover:bg-white/40 hover:shadow-md hover:translate-x-1 hover:border-gray-500/70 
+            transition-all duration-300 ease-in-out
+            md:hover:translate-x-0 md:hover:-translate-y-1
+}
+
+.card-about p {
+    @apply text-[10px] md:text-[14px]
+}
+
+.title-sm {
+    @apply text-[8px] line-clamp-none md:text-[12px]
+}
+
+.project-card {
+    @apply bg-white/30 backdrop-blur-md rounded-2xl shadow-md 
+            hover:bg-white/40 hover:shadow-lg hover:scale-101 
+            transition-all duration-300 ease-in-out
+}
+
+.project-info {
+    @apply flex flex-col gap-2 p-[10px_15px]
+}
+
+.tag-container {
+    @apply flex gap-2 justify-center mt-2.5
+}
+
+.tag {
+    @apply text-[8px] bg-amber-100/70 rounded-xl p-[2px_5px]
+            md:text-[11px]
+}
+
+.project-btn {
+    @apply text-center
+}
