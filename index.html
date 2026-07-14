@@ -5,43 +5,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portofolio Unais</title>
-  <link rel="stylesheet" crossorigin href="/D_Portofolio_Revisi/assets/index-BQuwNIHQ.css">
+  <link rel="stylesheet" crossorigin href="/D_Portofolio_Revisi/assets/index-CMKz0gVz.css">
 </head>
 
 <body>
 
-  <header class="flex flex-row justify-between p-[5px_2%] gap-3 bg-custom-gradient-1 sticky top-0 z-50 ">
+  <header class="flex flex-row justify-between p-[5px_5%] gap-3 bg-custom-gradient-1 sticky top-0 z-50 shadow-xl
+  md:px-[8%]">
     <div class="logo">
       <h1>Portofolio <span>Unais</span></h1>
     </div>
-    <nav class="flex gap-2">
-      <a style="font-size: 20px; font-weight: 600;" href="#home">Home</a>
-      <a style="font-size: 20px; font-weight: 600;" href="#about">About</a>
-      <a style="font-size: 20px; font-weight: 600;" href="#project">Project</a>
-      <a style="font-size: 20px; font-weight: 600;" href="#contact">Contact</a>
+    <nav class="flex items-center gap-2 md:gap-4">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#project">Project</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <section id="home" class="section-1 layout-section">
 
-    <div class="flex flex-row gap-2">
+    <div class="flex flex-row gap-3 md:flex-col">
 
       <div class="flex flex-col gap-2">
         <h5>Welcome to my Website</h5>
-        <h1>Halo, Aku <span class="highlight">Unais</span></h1>
+        <h1>Halo, Aku <span>Unais</span></h1>
         <p>Seorang pembelajar otodidak yang aktif mengeksplorasi coding, desain visual, dan sistem
           produktivitas. Saat ini fokus mendalami HTML, CSS, dan JavaScript.</p>
-        <div class="flex flex-row gap-2">
-          <a href="#about" class="bg-amber-500">Learn More</a>
-          <a href="#project" class="bg-transparent border-2 border-amber-500">View Projects</a>
+        <div class="flex flex-row gap-2 items-center justify-center md:mt-2">
+          <a href="#about" class="bg-amber-500 border-2 border-amber-500 hover:border-amber-600/90 hover:bg-amber-600/90 hover:text-white">Learn More</a>
+          <a href="#project" class="bg-transparent border-2 border-amber-500 hover:bg-amber-500 hover:text-white">View Projects</a>
         </div>
       </div>
 
-      <div class="flex flex-col gap-3">
-        <img src="/D_Portofolio_Revisi/assets/Foto-Profilku-DKqobUIQ.jpg" alt="Foto Ahmad" class="border-2 border-white">
-        <div class="flex flex-row gap-2">
-          <a href="https://github.com/alkhudori1026" target="_blank" class="bg-black text-white">Github</a>
-          <a href="https://www.instagram.com/aanais.ali/" target="_blank" class="bg-red-500 text-black">Instagram</a>
+      <div class="flex flex-col gap-3 justify-center">
+        <div class="flex justify-center md:mt-6">
+          <img src="/D_Portofolio_Revisi/assets/Foto-Profilku-DKqobUIQ.jpg" alt="Foto Ahmad" 
+              class="border-2 border-white size-25 
+                  md:size-72 md:border-4">
+        </div>
+        <div class="flex flex-row gap-2 md:justify-center md:mt-2">
+          <a href="https://github.com/alkhudori1026" target="_blank" class="bg-black text-white hover:bg-white hover:text-black">Github</a>
+          <a href="https://www.instagram.com/aanais.ali/" target="_blank" class="bg-red-500 text-black hover:bg-white hover:text-red-500">Instagram</a>
         </div>
       </div>
 
@@ -51,42 +56,44 @@
 
   <!-- Section About -->
   <section id="about" class="section-2 layout-section">
-    <div class="about-container">
+    <div class="flex flex-row md:flex-col gap-3 ">
 
       <!-- Kolom Kiri: Teks Cerita -->
-      <div class="about-text">
+      <div class="flex flex-col gap-2">
         <h5>MENGENAL LEBIH DEKAT</h5>
-        <h2>Tentang <span class="highlight">Saya</span></h2>
-        <p>Hai! Nama saya Unais Ali. Saya adalah seorang pembelajar otodidak yang saat ini sedang aktif mendalami dunia
-          teknologi dan pengembangan web.</p>
-        <p>Bagi saya, coding bukan sekadar menulis baris kode, melainkan seni menyelesaikan masalah dan
-          membangun sesuatu yang bermanfaat bagi orang banyak. Selain coding, saya juga sangat tertarik dengan
-          prinsip desain visual dan sistem produktivitas untuk mengoptimalkan proses belajar sehari-hari.</p>
+        <h1>Tentang <span>Saya</span></h2>
+          <p class="text-justify">Hai! Nama saya Unais Ali. Saya adalah seorang pembelajar otodidak yang saat ini sedang aktif mendalami
+            dunia
+            teknologi dan pengembangan web.</p>
+          <p class="text-justify">Bagi saya, coding bukan sekadar menulis baris kode, melainkan seni menyelesaikan masalah dan
+            membangun sesuatu yang bermanfaat bagi orang banyak. Selain coding, saya juga sangat tertarik dengan
+            prinsip desain visual dan sistem produktivitas untuk mengoptimalkan proses belajar sehari-hari.</p>
       </div>
 
       <!-- Kolom Kanan: Kotak Detail Singkat -->
-      <div class="about-details">
-        <div class="detail-card" style="display: flex; flex-direction: column; gap:5px;">
+      <div class="flex flex-col gap-2 justify-center
+                  md:grid md:grid-cols-2 md:gap-5 md:mt-4">
+        <div class="card-about gap-1 md:row-span-2">
           <h3>Riwayat Pendidikan</h3>
           <div>
-            <p style="color: var(--text-muted); font-size: 12px;">SD</p>
+            <span class="title-sm">SD</span>
             <p>MI Annajiyah, Bandung 2014-2018</p>
-            <p>SDIT YABIS, Bontang 2018-2020</p>
+            <p class="text-start!">SDIT YABIS, Bontang 2018-2020</p>
           </div>
           <div>
-            <p style="color: var(--text-muted); font-size: 12px;">SMP</p>
+            <span class="title-sm">SMP</span>
             <p>MTS Annajah, Bekasi 2020-2023</p>
           </div>
           <div>
-            <p style="color: var(--text-muted); font-size: 12px;">SMA</p>
+            <span class="title-sm">SMA</span>
             <p>MA Annajah, Bekasi 2023-2026</p>
           </div>
         </div>
-        <div class="detail-card">
+        <div class="card-about">
           <h3>Fokus Saat Ini</h3>
           <p>Frontend Web Dev (HTML, CSS, JS)</p>
         </div>
-        <div class="detail-card">
+        <div class="card-about">
           <h3>Minat Lain</h3>
           <p>Desain Visual & Produktivitas</p>
         </div>
@@ -99,20 +106,22 @@
 
     <div class="project-header">
       <h5>KARYA TERBAIK</h5>
-      <h2>Proyek <span class="highlight">Pilihan</span></h2>
+      <h1>Proyek <span>Pilihan</span></h2>
     </div>
 
-    <div class="project-grid">
+    <div class="grid md:grid-cols-3 gap-3 mt-4">
 
       <div class="project-card">
         <div class="project-info">
           <h3>Kakeibo Financial Tracker</h3>
           <p>Sistem manajemen keuangan pribadi otomatis di Google Sheets menggunakan metode budgeting ala
             Jepang untuk melacak uang jajan bulanan.</p>
-          <span class="tag">Google Sheets</span>
-          <span class="tag">Productivity</span>
+          <div class="tag-container">
+            <span class="tag">Google Sheets</span>
+            <span class="tag">Productivity</span>
+          </div>
           <a href="https://drive.google.com/file/d/1ykQ1IhuZ97ryJfjtg2slIqkxn9ZXHddC/view?usp=drive_link"
-            target="_blank" rel="noopener noreferrer">Lihat template di drive</a>
+            target="_blank" rel="noopener noreferrer" class="project-btn">Lihat template di drive</a>
         </div>
       </div>
 
@@ -121,8 +130,10 @@
           <h3>Ashab Kamus Brand Design</h3>
           <p>Pengembangan konsep visual, pemilihan tipografi, dan perancangan palet warna HSB untuk layout
             proyek media edukasi.</p>
-          <span class="tag">Branding</span>
-          <span class="tag">UI/UX Design</span>
+          <div class="tag-container">
+            <span class="tag">Branding</span>
+            <span class="tag">UI/UX Design</span>
+          </div>
           <a href="https://www.instagram.com/ashabkamus/" target="_blank" rel="noopener noreferrer">Lihat di
             Instagram</a>
         </div>
@@ -133,8 +144,10 @@
           <h3>Personal Responsive Portfolio</h3>
           <p>Desain dan koding website portofolio modern menggunakan HTML, variabel :root CSS, dan sistem
             layouting Flexbox.</p>
-          <span class="tag">HTML</span>
-          <span class="tag">CSS Flexbox</span>
+          <div class="tag-container">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS Flexbox</span>
+          </div>
           <a href="https://github.com/alkhudori1026/Portofolio-Ahmad" target="_blank" rel="noopener noreferrer">Lihat di
             GitHub</a>
         </div>
@@ -146,18 +159,18 @@
 
   <!-- Section Contact -->
   <section id="contact" class="section-2 layout-section">
-    <div class="contact-container">
+    <div class="flex flex-col items-center gap-1">
       <h5>HUBUNGI AKU</h5>
-      <h2>Mari Berkolaborasi <span class="highlight">Bersama</span></h2>
-      <p>Anais selalu terbuka untuk diskusi proyek baru, ide kreatif, atau sekadar mengobrol tentang dunia
+      <h1>Mari Berkolaborasi <span>Bersama</span></h2>
+      <p class="text-center">Anais selalu terbuka untuk diskusi proyek baru, ide kreatif, atau sekadar mengobrol tentang dunia
         produktivitas dan desain.</p>
 
-      <div class="contact-buttons">
+      <div class="flex items-center justify-center gap-2 mt-2">
         <!-- Tombol Utama (Pakai warna Split 1 / Oranye) -->
-        <a href="mailto:alkhudori.1026@gmail.com" class="btn-primary" target="_blank" rel="noopener noreferrer">Kirim
+        <a href="mailto:alkhudori.1026@gmail.com" class="bg-amber-200 border-2 border-amber-200 hover:bg-amber-500 hover:border-amber-500 hover:text-white" target="_blank" rel="noopener noreferrer">Kirim
           Email</a>
         <!-- Tombol Sekunder (Pakai warna Split 2 / Kuning) -->
-        <a href="https://wa.me/6283879805997" class="btn-secondary" target="_blank" rel="noopener noreferrer">Hubungi
+        <a href="https://wa.me/6283879805997" class="bg-transparent border-2 border-amber-200 hover:bg-amber-200 hover:text-white" target="_blank" rel="noopener noreferrer">Hubungi
           via WA</a>
       </div>
     </div>
